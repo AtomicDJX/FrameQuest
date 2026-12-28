@@ -5,6 +5,8 @@
 A game hub for the original Oculus Quest: PC games on a giant virtual screen, PC VR, your PC's desktop,
 and the games installed on the headset, all from one controller-friendly home.
 
+**Community:** [r/FrameQuest](https://www.reddit.com/r/FrameQuest/) on Reddit, for questions, ideas, screenshots and news.
+
 > **Made with the help of Claude:** this project is made with the help of [Claude](https://claude.com), an AI by Anthropic, which wrote much of the
 > code and text. FrameQuest isn't affiliated with Anthropic.
 
